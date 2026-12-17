@@ -27,7 +27,7 @@ body_class: scholar-site scholar-site--archive-page scholar-site--research
   **ACL 2026** · *The 64th Annual Meeting of the Association for Computational Linguistics.*
 
 - ### DiffCoT: Diffusion-styled Chain-of-Thought Reasoning in LLMs  
-  Shidong Cao, **Hongzhan Lin**, Yuxuan Gu, Ziyang Luo, Jing Ma  
+  Shidong Cao, **Hongzhan Lin** (Project Leader), Yuxuan Gu, Ziyang Luo, Jing Ma<br>
   **ACL 2026** · *The 64th Annual Meeting of the Association for Computational Linguistics (Findings).*
 
 - ### From Storage to Experience: A Survey on the Evolution of LLM Agent Memory Mechanisms  
