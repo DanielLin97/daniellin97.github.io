@@ -34,17 +34,9 @@ body_class: scholar-site scholar-site--archive-page scholar-site--research
   Shidong Cao, **Hongzhan Lin** (Project Leader), Yuxuan Gu, Ziyang Luo, Jing Ma<br>
   **ACL 2026** · *The 64th Annual Meeting of the Association for Computational Linguistics (Findings).*
 
-- ### Probabilistic Concept Graph Reasoning for Multimodal Misinformation Detection  
-  Ruichao Yang, Wei Gao, Xiaobin Zhu, Jing Ma, **Hongzhan Lin**, Ziyang Luo, Bo-Wen Zhang, Xu-Cheng Yin  
-  **CVPR 2026** · *The IEEE/CVF Conference on Computer Vision and Pattern Recognition 2026.*
-
 - ### REFLEX: Self-Refining Explainable Fact-Checking via Verdict-Anchored Style Control  
   Chuyi Kong, Wei Gao, Jing Ma, **Hongzhan Lin**, Yuxi Sun  
   **ACL 2026** · *The 64th Annual Meeting of the Association for Computational Linguistics.*
-
-- ### EvolProver: Advancing Automated Theorem Proving by Evolving Formalized Problems via Symmetry and Difficulty  
-  Yuchen Tian, Ruiyuan Huang, Xuanwu Wang, Jing Ma, Zengfeng Huang, Ziyang Luo, **Hongzhan Lin**, et al.  
-  **ICLR 2026** · *The Fourteenth International Conference on Learning Representations.*
 
 - ### From Storage to Experience: A Survey on the Evolution of LLM Agent Memory Mechanisms  
   Jinghao Luo, Yuchen Tian, Chuxue Cao, Ziyang Luo, **Hongzhan Lin**, Kaixin Li, et al.  
@@ -53,6 +45,14 @@ body_class: scholar-site scholar-site--archive-page scholar-site--research
 - ### Dialectical Structured Reasoning for Explainable Multimodal Fake News Detection  
   Ruichao Yang, Yufan Bian, Wei Gao, Bo-Wen Zhang, Jing Ma, **Hongzhan Lin**, Ziyang Luo, et al.  
   **ACL 2026** · *The 64th Annual Meeting of the Association for Computational Linguistics (Findings).*
+
+- ### Probabilistic Concept Graph Reasoning for Multimodal Misinformation Detection  
+  Ruichao Yang, Wei Gao, Xiaobin Zhu, Jing Ma, **Hongzhan Lin**, Ziyang Luo, Bo-Wen Zhang, Xu-Cheng Yin  
+  **CVPR 2026** · *The IEEE/CVF Conference on Computer Vision and Pattern Recognition 2026.*
+
+- ### EvolProver: Advancing Automated Theorem Proving by Evolving Formalized Problems via Symmetry and Difficulty  
+  Yuchen Tian, Ruiyuan Huang, Xuanwu Wang, Jing Ma, Zengfeng Huang, Ziyang Luo, **Hongzhan Lin**, et al.  
+  **ICLR 2026** · *The Fourteenth International Conference on Learning Representations.*
 
 - ### Talker-T2AV: Joint Talking Audio-Video Generation with Autoregressive Diffusion Modeling  
   Zhen Ye, Xu Tan, Aoxiong Yin, **Hongzhan Lin**, Guangyan Zhang, et al.    
@@ -67,25 +67,9 @@ body_class: scholar-site scholar-site--archive-page scholar-site--research
   **Hongzhan Lin**, Yang Deng, Yuxuan Gu, Wenxuan Zhang, Jing Ma, See-Kiong Ng, Tat-Seng Chua  
   **ACL 2025** · *The 63rd Annual Meeting of the Association for Computational Linguistics.*
 
-- ### MemeArena: Automating Context-Aware Unbiased Evaluation of Harmfulness Understanding for Multimodal Large Language Models  
-  Zixin Chen, **Hongzhan Lin** (Corresponding Author), Kaixin Li, Ziyang Luo, Yayue Deng, Jing Ma<br>
-  **EMNLP 2025** · *The 2025 Conference on Empirical Methods in Natural Language Processing (Oral).*
-
 - ### AdamMeme: Adaptively Probe the Reasoning Capacity of Multimodal Large Language Models on Harmfulness  
   Zixin Chen, **Hongzhan Lin** (Corresponding Author), Kaixin Li, Ziyang Luo, Zhen Ye, Guang Chen, Zhiyong Huang, Jing Ma<br>
   **ACL 2025** · *The 63rd Annual Meeting of the Association for Computational Linguistics.*
-
-- ### ScreenSpot-Pro: GUI Grounding for Professional High-Resolution Computer Use  
-  Kaixin Li, Ziyang Meng, **Hongzhan Lin**, Ziyang Luo, Yuchen Tian, Jing Ma, Zhiyong Huang, Tat-Seng Chua  
-  **MM 2025** · *The 33rd ACM International Conference on Multimedia (Oral).*
-
-- ### Meme Trojan: Backdoor Attacks Against Hateful Meme Detection via Cross-Modal Triggers  
-  Ruofei Wang, **Hongzhan Lin**, Ziyuan Luo, Ka Chun Cheung, Simon See, Jing Ma, Renjie Wan  
-  **AAAI 2025** · *The 39th AAAI Conference on Artificial Intelligence (Oral).*
-
-- ### MM-CRITIC: A Holistic Evaluation of Large Multimodal Models as Multimodal Critique  
-  Gailun Zeng, Ziyang Luo, **Hongzhan Lin**, Yuchen Tian, Kaixin Li, Ziyang Gong, Jianxiong Guo, Jing Ma  
-  **EMNLP 2025** · *The 2025 Conference on Empirical Methods in Natural Language Processing (Findings).*
 
 - ### Tree-of-Evolution: Tree-Structured Instruction Evolution for Code Generation in Large Language Models  
   Ziyang Luo, Kaixin Li, **Hongzhan Lin**, Yuchen Tian, Mohan Kankanhalli, Jing Ma  
@@ -103,13 +87,29 @@ body_class: scholar-site scholar-site--archive-page scholar-site--research
   Shuai Niu, Jing Ma, **Hongzhan Lin**, Liang Bai, Zhihua Wang, Wei Bi, Richard Yi Da Xu, Guo Li, Xian Yang  
   **ACL 2025** · *The 63rd Annual Meeting of the Association for Computational Linguistics (Findings).*
 
-- ### ScratchEval: Are GPT-4o Smarter than My Child? Evaluating Large Multimodal Models with Visual Programming Challenges  
-  Rao Fu, Ziyang Luo, **Hongzhan Lin**, Zhen Ye, Jing Ma  
-  **NAACL 2025** · *2025 Annual Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics.*
+- ### MemeArena: Automating Context-Aware Unbiased Evaluation of Harmfulness Understanding for Multimodal Large Language Models  
+  Zixin Chen, **Hongzhan Lin** (Corresponding Author), Kaixin Li, Ziyang Luo, Yayue Deng, Jing Ma<br>
+  **EMNLP 2025** · *The 2025 Conference on Empirical Methods in Natural Language Processing (Oral).*
+
+- ### MM-CRITIC: A Holistic Evaluation of Large Multimodal Models as Multimodal Critique  
+  Gailun Zeng, Ziyang Luo, **Hongzhan Lin**, Yuchen Tian, Kaixin Li, Ziyang Gong, Jianxiong Guo, Jing Ma  
+  **EMNLP 2025** · *The 2025 Conference on Empirical Methods in Natural Language Processing (Findings).*
+
+- ### ScreenSpot-Pro: GUI Grounding for Professional High-Resolution Computer Use  
+  Kaixin Li, Ziyang Meng, **Hongzhan Lin**, Ziyang Luo, Yuchen Tian, Jing Ma, Zhiyong Huang, Tat-Seng Chua  
+  **MM 2025** · *The 33rd ACM International Conference on Multimedia (Oral).*
+
+- ### Meme Trojan: Backdoor Attacks Against Hateful Meme Detection via Cross-Modal Triggers  
+  Ruofei Wang, **Hongzhan Lin**, Ziyuan Luo, Ka Chun Cheung, Simon See, Jing Ma, Renjie Wan  
+  **AAAI 2025** · *The 39th AAAI Conference on Artificial Intelligence (Oral).*
 
 - ### Codec Does Matter: Exploring the Semantic Shortcoming of Codec for Audio Language Model  
   Zhen Ye, Peiwen Sun, Jiahe Lei, **Hongzhan Lin**, Xu Tan, Zheqi Dai, Qiuqiang Kong, Jianyi Chen, Jiahao Pan, Qifeng Liu, Yike Guo, Wei Xue  
   **AAAI 2025** · *The 39th AAAI Conference on Artificial Intelligence.*
+
+- ### ScratchEval: Are GPT-4o Smarter than My Child? Evaluating Large Multimodal Models with Visual Programming Challenges  
+  Rao Fu, Ziyang Luo, **Hongzhan Lin**, Zhen Ye, Jing Ma  
+  **NAACL 2025** · *2025 Annual Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics.*
 
 - ### CodeJudge-Eval: Can Large Language Models be Good Judges in Code Understanding?  
   Yuwei Zhao, Ziyang Luo, Yuchen Tian, **Hongzhan Lin**, Weixiang Yan, Annan Li, Jing Ma  
@@ -124,13 +124,25 @@ body_class: scholar-site scholar-site--archive-page scholar-site--research
   **Hongzhan Lin**, Ziyang Luo, Wei Gao, Jing Ma, Bo Wang, Ruichao Yang  
   **WWW 2024** · *The ACM Web Conference 2024 (Oral).*
 
+- ### Explainable Fake News Detection With Large Language Model via Defense Among Competing Wisdom  
+  Bo Wang, Jing Ma, **Hongzhan Lin**, Zhiwei Yang, Ruichao Yang, Yuan Tian, Yi Chang  
+  **WWW 2024** · *The ACM Web Conference 2024.*
+
 - ### Towards Low-Resource Harmful Meme Detection with LMM Agents  
   Jianzhao Huang, **Hongzhan Lin** (Corresponding Author), Ziyan Liu, Ziyang Luo, Guang Chen, Jing Ma<br>
+  **EMNLP 2024** · *The 2024 Conference on Empirical Methods in Natural Language Processing.*
+
+- ### AMR-Evol: Adaptive Modular Response Evolution Elicits Better Knowledge Distillation for Large Language Models in Code Generation  
+  Ziyang Luo, Xin Li, **Hongzhan Lin**, Jing Ma, Lidong Bing  
   **EMNLP 2024** · *The 2024 Conference on Empirical Methods in Natural Language Processing.*
 
 - ### CofiPara: A Coarse-to-fine Paradigm for Multimodal Sarcasm Target Identification with Large Multimodal Models  
   Zixin Chen, **Hongzhan Lin** (Co-first Author), Ziyang Luo, Mingfei Cheng, Jing Ma, Guang Chen<br>
   **ACL 2024** · *The 62nd Annual Meeting of the Association for Computational Linguistics.*
+
+- ### Reinforcement Tuning for Detecting Stances and Debunking Rumors Jointly with Large Language Models  
+  Ruichao Yang, Wei Gao, Jing Ma, **Hongzhan Lin**, Bo Wang  
+  **ACL 2024** · *The 62nd Annual Meeting of the Association for Computational Linguistics (Findings).*
 
 - ### Unleashing Trigger-Free Event Detection: Revealing Event Correlations via A Contrastive Derangement Framework  
   **Hongzhan Lin**, Haiqin Yang, Ziyang Luo, Jing Ma  
@@ -139,18 +151,6 @@ body_class: scholar-site scholar-site--archive-page scholar-site--research
 - ### Towards low-resource rumor detection: Unified contrastive transfer with propagation structure  
   **Hongzhan Lin**, Jing Ma, Ruichao Yang, Zhiwei Yang, Mingfei Cheng  
   **Neurocomputing**.
-
-- ### AMR-Evol: Adaptive Modular Response Evolution Elicits Better Knowledge Distillation for Large Language Models in Code Generation  
-  Ziyang Luo, Xin Li, **Hongzhan Lin**, Jing Ma, Lidong Bing  
-  **EMNLP 2024** · *The 2024 Conference on Empirical Methods in Natural Language Processing.*
-
-- ### Explainable Fake News Detection With Large Language Model via Defense Among Competing Wisdom  
-  Bo Wang, Jing Ma, **Hongzhan Lin**, Zhiwei Yang, Ruichao Yang, Yuan Tian, Yi Chang  
-  **WWW 2024** · *The ACM Web Conference 2024.*
-
-- ### Reinforcement Tuning for Detecting Stances and Debunking Rumors Jointly with Large Language Models  
-  Ruichao Yang, Wei Gao, Jing Ma, **Hongzhan Lin**, Bo Wang  
-  **ACL 2024** · *The 62nd Annual Meeting of the Association for Computational Linguistics (Findings).*
 
 ## 2023
 - ### Zero-Shot Rumor Detection with Propagation Structure via Prompt Learning  
@@ -161,13 +161,13 @@ body_class: scholar-site scholar-site--archive-page scholar-site--research
   **Hongzhan Lin**, Ziyang Luo, Jing Ma, Long Chen  
   **EMNLP 2023** · *The 2023 Conference on Empirical Methods in Natural Language Processing (Findings).*
 
-- ### Dual-Scale Interest Extraction Framework with Self-Supervision for Sequential Recommendation  
-  Liangliang Chen, **Hongzhan Lin** (Co-first Author), Jinshan Ma, Guang Chen<br>
-  **ECAI 2023** · *26th European Conference on Artificial Intelligence (Oral).*
-
 - ### WSDMS: Debunk Fake News via Weakly Supervised Detection of Misinforming Sentences with Contextualized Social Wisdom  
   Ruichao Yang, Wei Gao, Jing Ma, **Hongzhan Lin**, Zhiwei Yang  
   **EMNLP 2023** · *The 2023 Conference on Empirical Methods in Natural Language Processing (Oral).*
+
+- ### Dual-Scale Interest Extraction Framework with Self-Supervision for Sequential Recommendation  
+  Liangliang Chen, **Hongzhan Lin** (Co-first Author), Jinshan Ma, Guang Chen<br>
+  **ECAI 2023** · *26th European Conference on Artificial Intelligence (Oral).*
 
 - ### Semantic-Consistent Learning for One-Shot Joint Entity and Relation Extraction  
   Jinglei Li, Yajing Xu, **Hongzhan Lin**, Guang Chen, Bosen Zhang, Boya Ren  
