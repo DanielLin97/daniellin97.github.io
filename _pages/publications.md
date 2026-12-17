@@ -64,7 +64,7 @@ body_class: scholar-site scholar-site--archive-page scholar-site--research
 
 ## 2025
 - ### MemeArena: Automating Context-Aware Unbiased Evaluation of Harmfulness Understanding for Multimodal Large Language Models  
-  Zixin Chen, **Hongzhan Lin**\*, Kaixin Li, Ziyang Luo, Yayue Deng, Jing Ma  
+  Zixin Chen, **Hongzhan Lin** (Co-first Author, Corresponding Author), Kaixin Li, Ziyang Luo, Yayue Deng, Jing Ma<br>
   **EMNLP 2025** · *The 2025 Conference on Empirical Methods in Natural Language Processing (Oral).*
 
 - ### MM-CRITIC: A Holistic Evaluation of Large Multimodal Models as Multimodal Critique  
@@ -76,7 +76,7 @@ body_class: scholar-site scholar-site--archive-page scholar-site--research
   **ACL 2025** · *The 63rd Annual Meeting of the Association for Computational Linguistics.*
 
 - ### AdamMeme: Adaptively Probe the Reasoning Capacity of Multimodal Large Language Models on Harmfulness  
-  Zixin Chen, **Hongzhan Lin**\*, Kaixin Li, Ziyang Luo, Zhen Ye, Guang Chen, Zhiyong Huang, Jing Ma  
+  Zixin Chen, **Hongzhan Lin** (Corresponding Author), Kaixin Li, Ziyang Luo, Zhen Ye, Guang Chen, Zhiyong Huang, Jing Ma<br>
   **ACL 2025** · *The 63rd Annual Meeting of the Association for Computational Linguistics.*
 
 - ### Tree-of-Evolution: Tree-Structured Instruction Evolution for Code Generation in Large Language Models  
@@ -121,7 +121,7 @@ body_class: scholar-site scholar-site--archive-page scholar-site--research
 
 ## 2024
 - ### Towards Low-Resource Harmful Meme Detection with LMM Agents  
-  Jianzhao Huang, **Hongzhan Lin**\*, Ziyan Liu, Ziyang Luo, Guang Chen, Jing Ma  
+  Jianzhao Huang, **Hongzhan Lin** (Co-first Author, Corresponding Author), Ziyan Liu, Ziyang Luo, Guang Chen, Jing Ma<br>
   **EMNLP 2024** · *The 2024 Conference on Empirical Methods in Natural Language Processing.*
 
 - ### AMR-Evol: Adaptive Modular Response Evolution Elicits Better Knowledge Distillation for Large Language Models in Code Generation  
@@ -137,7 +137,7 @@ body_class: scholar-site scholar-site--archive-page scholar-site--research
   **WWW 2024** · *The ACM Web Conference 2024.*
 
 - ### CofiPara: A Coarse-to-fine Paradigm for Multimodal Sarcasm Target Identification with Large Multimodal Models  
-  Zixin Chen, **Hongzhan Lin**\*, Ziyang Luo, Mingfei Cheng, Jing Ma, Guang Chen  
+  Zixin Chen, **Hongzhan Lin** (Co-first Author), Ziyang Luo, Mingfei Cheng, Jing Ma, Guang Chen<br>
   **ACL 2024** · *The 62nd Annual Meeting of the Association for Computational Linguistics.*
 
 - ### Reinforcement Tuning for Detecting Stances and Debunking Rumors Jointly with Large Language Models  
@@ -162,7 +162,7 @@ body_class: scholar-site scholar-site--archive-page scholar-site--research
   **EMNLP 2023** · *The 2023 Conference on Empirical Methods in Natural Language Processing (Oral).*
 
 - ### Dual-Scale Interest Extraction Framework with Self-Supervision for Sequential Recommendation  
-  Liangliang Chen, **Hongzhan Lin**\*, Jinshan Ma, Guang Chen  
+  Liangliang Chen, **Hongzhan Lin** (Co-first Author), Jinshan Ma, Guang Chen<br>
   **ECAI 2023** · *26th European Conference on Artificial Intelligence (Oral).*
 
 - ### Zero-Shot Rumor Detection with Propagation Structure via Prompt Learning  
