@@ -124,13 +124,13 @@ body_class: scholar-site scholar-site--archive-page scholar-site--research
   **Hongzhan Lin**, Ziyang Luo, Wei Gao, Jing Ma, Bo Wang, Ruichao Yang  
   **WWW 2024** · *The ACM Web Conference 2024 (Oral).*
 
-- ### Towards Low-Resource Harmful Meme Detection with LMM Agents  
-  Jianzhao Huang, **Hongzhan Lin** (Corresponding Author), Ziyan Liu, Ziyang Luo, Guang Chen, Jing Ma<br>
-  **EMNLP 2024** · *The 2024 Conference on Empirical Methods in Natural Language Processing.*
-
 - ### CofiPara: A Coarse-to-fine Paradigm for Multimodal Sarcasm Target Identification with Large Multimodal Models  
   Zixin Chen, **Hongzhan Lin** (Co-first Author), Ziyang Luo, Mingfei Cheng, Jing Ma, Guang Chen<br>
   **ACL 2024** · *The 62nd Annual Meeting of the Association for Computational Linguistics.*
+
+- ### Towards Low-Resource Harmful Meme Detection with LMM Agents  
+  Jianzhao Huang, **Hongzhan Lin** (Corresponding Author), Ziyan Liu, Ziyang Luo, Guang Chen, Jing Ma<br>
+  **EMNLP 2024** · *The 2024 Conference on Empirical Methods in Natural Language Processing.*
 
 - ### Unleashing Trigger-Free Event Detection: Revealing Event Correlations via A Contrastive Derangement Framework  
   **Hongzhan Lin**, Haiqin Yang, Ziyang Luo, Jing Ma  
