@@ -64,7 +64,7 @@ body_class: scholar-site scholar-site--archive-page scholar-site--research
 
 ## 2025
 - ### MemeArena: Automating Context-Aware Unbiased Evaluation of Harmfulness Understanding for Multimodal Large Language Models  
-  Zixin Chen, **Hongzhan Lin** (Co-first Author, Corresponding Author), Kaixin Li, Ziyang Luo, Yayue Deng, Jing Ma<br>
+  Zixin Chen, **Hongzhan Lin** (Corresponding Author), Kaixin Li, Ziyang Luo, Yayue Deng, Jing Ma<br>
   **EMNLP 2025** · *The 2025 Conference on Empirical Methods in Natural Language Processing (Oral).*
 
 - ### MM-CRITIC: A Holistic Evaluation of Large Multimodal Models as Multimodal Critique  
@@ -121,7 +121,7 @@ body_class: scholar-site scholar-site--archive-page scholar-site--research
 
 ## 2024
 - ### Towards Low-Resource Harmful Meme Detection with LMM Agents  
-  Jianzhao Huang, **Hongzhan Lin** (Co-first Author, Corresponding Author), Ziyan Liu, Ziyang Luo, Guang Chen, Jing Ma<br>
+  Jianzhao Huang, **Hongzhan Lin** (Corresponding Author), Ziyan Liu, Ziyang Luo, Guang Chen, Jing Ma<br>
   **EMNLP 2024** · *The 2024 Conference on Empirical Methods in Natural Language Processing.*
 
 - ### AMR-Evol: Adaptive Modular Response Evolution Elicits Better Knowledge Distillation for Large Language Models in Code Generation  
