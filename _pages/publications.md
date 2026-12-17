@@ -12,6 +12,15 @@ body_class: scholar-site scholar-site--archive-page scholar-site--research
 
 <span style="font-family: 'euclid';">
 
+## 2027
+- ### MemeAegis: Self-Improving Agentic Reasoning over Harmful Associations for Controllable Meme Detoxification
+  Gailun Zeng, **Hongzhan Lin** (Corresponding Author), Ziyang Luo, Mong-Li Lee, Wynne Hsu<br>
+  **AAAI 2027** · *The 41st Annual AAAI Conference on Artificial Intelligence.*
+
+- ### StreamCast: Benchmarking MLLMs for Future Prediction in Interactive Livestreams
+  Zixin Chen, **Hongzhan Lin** (Co-first Author), Roy Ka-Wei Lee, Jia Li, Rui Cao<br>
+  **ICLR 2027** · *The Fifteenth International Conference on Learning Representations.*
+
 ## 2026
 - ### REFLEX: Self-Refining Explainable Fact-Checking via Verdict-Anchored Style Control  
   Chuyi Kong, Wei Gao, Jing Ma, **Hongzhan Lin**, Yuxi Sun  
