@@ -36,6 +36,8 @@ Before that, I earned my bachelor's and master's degrees from the PRIS Lab at Be
   {% endfor %}
 </ul>
 
+<p>{{ site.data.research_interests.goal | escape }}</p>
+
 [View all publications](/publications/)
 
 📢Current Highlights

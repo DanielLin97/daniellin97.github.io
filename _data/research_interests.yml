@@ -3,9 +3,12 @@ statement: >-
   I study how AI systems interpret social cues in text, images, and video.
   I also develop ways to test whether the evidence available to a model justifies its decisions.
 intro: >-
-  My early work on rumors examined how replies to a post can help us assess a claim.
-  In memes, the key to understanding harm often lies in how a caption changes the meaning of an image.
-  My recent work asks a related question about AI agents: what evidence should an agent check before it acts?
+  A reply can cast doubt on a claim. A caption can turn an ordinary photo into an insult.
+  My work on rumors and memes asks how models interpret these cues and how we can
+  evaluate the reasoning behind their judgments.
+goal: >-
+  My long-term goal is to build AI agents that can tell when they have enough evidence
+  to act and when they need to seek more information.
 preprints:
   - short_title: "From Evidence to Action"
     title: "From Evidence to Action: How Tool-Using Agents Fail"

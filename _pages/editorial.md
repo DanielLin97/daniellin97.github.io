@@ -93,6 +93,7 @@ excerpt: "Hongzhan Lin is a Research Fellow at the National University of Singap
     </article>
     {% endfor %}
   </div>
+  <p class="research-goal">{{ site.data.research_interests.goal | escape }}</p>
 </section>
 
 <aside class="scholar-callout" aria-labelledby="collaboration-title">
