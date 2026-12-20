@@ -1,0 +1,29 @@
+- title: Multimodal Reasoning
+  description: How do models combine language, images, and video to infer what people mean or what happens next?
+  topics:
+    - name: Livestream forecasting
+      papers: [StreamCast]
+    - name: Sarcasm target identification
+      papers: [CofiPara]
+    - name: Explaining implicit harm in memes
+      papers: [EXPLAINHM++, Multimodal Debate, Beneath the Surface]
+
+- title: Multimodal Safety
+  description: How reliably can models recognize harmful memes, and can they edit out the harm while preserving the message?
+  topics:
+    - name: Safety evaluation
+      papers: [GOAT-Bench, MemeArena, AdamMeme]
+    - name: Few-shot harm detection
+      papers: [LMM Agents]
+    - name: Meme detoxification
+      papers: [MemeAegis]
+
+- title: Information Integrity
+  description: How can we verify claims and detect emerging rumors when few labeled examples are available?
+  topics:
+    - name: Evaluating LLM fact-checking
+      papers: [FACT-AUDIT]
+    - name: Zero-shot and low-resource rumor detection
+      papers: [Response-Aware Prompting, Adversarial Contrastive Learning]
+    - name: Modeling online conversations
+      papers: [Claim-Guided Graph Attention]

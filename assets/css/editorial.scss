@@ -365,9 +365,38 @@ body.scholar-site--home .research-card:nth-child(3) {
 }
 
 body.scholar-site--home .research-card h3,
-body.scholar-site--home .research-card p {
+body.scholar-site--home .research-card p,
+body.scholar-site--home .research-topics {
   position: relative;
   z-index: 1;
+}
+
+body.scholar-site--home .research-topics {
+  margin: 1.3rem 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.9rem;
+  line-height: 1.5;
+
+  li {
+    margin: 0.8rem 0 0;
+  }
+
+  span {
+    display: block;
+    font-weight: 600;
+  }
+
+  a {
+    color: var(--scholar-navy);
+    text-decoration: underline;
+    text-underline-offset: 0.16em;
+    text-decoration-color: var(--scholar-gold);
+  }
+
+  a:hover, a:focus-visible {
+    text-decoration-color: currentColor;
+  }
 }
 
 body.scholar-site--home .scholar-callout {

@@ -81,21 +81,15 @@ excerpt: "Hongzhan Lin is a Research Fellow at the National University of Singap
   <div class="scholar-section__heading">
     <p class="scholar-index">Research</p>
     <h2 id="research-title">Research interests</h2>
-    <p>My work focuses on reliable and interpretable AI systems for language, multimodal content, and online communities.</p>
   </div>
   <div class="research-grid">
+    {% for area in site.data.research_interests %}
     <article class="research-card">
-      <h3>Trustworthy Language Models</h3>
-      <p>Dynamic fact-checking, model evaluation, and methods that make language-model decisions more accountable.</p>
+      <h3>{{ area.title | escape }}</h3>
+      <p>{{ area.description | escape }}</p>
+      {% include research-topics.html topics=area.topics %}
     </article>
-    <article class="research-card">
-      <h3>Multimodal Reasoning</h3>
-      <p>Reasoning across text and images to understand nuanced, implicit, and potentially harmful online content.</p>
-    </article>
-    <article class="research-card">
-      <h3>Social Computing</h3>
-      <p>Computational approaches to misinformation, rumors, and the dynamics of information in online communities.</p>
-    </article>
+    {% endfor %}
   </div>
 </section>
 

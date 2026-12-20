@@ -19,11 +19,16 @@ Before that, I earned my bachelor's and master's degrees from the PRIS Lab at Be
 🔬Research Interests
 ======
 
-My work focuses on reliable and interpretable AI systems for language, multimodal content, and online communities.
+<ul id="research">
+  {% for area in site.data.research_interests %}
+  <li>
+    <strong>{{ area.title | escape }}:</strong> {{ area.description | escape }}
+    {% include research-topics.html topics=area.topics %}
+  </li>
+  {% endfor %}
+</ul>
 
-- **Trustworthy Language Models:** Dynamic fact-checking, model evaluation, and methods that make language-model decisions more accountable.
-- **Multimodal Reasoning:** Reasoning across text and images to understand nuanced, implicit, and potentially harmful online content.
-- **Social Computing:** Computational approaches to misinformation, rumors, and the dynamics of information in online communities.
+[View all publications](/publications/)
 
 📢Current Highlights
 ======

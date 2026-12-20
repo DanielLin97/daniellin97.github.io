@@ -1,11 +1,13 @@
 - year: 2027
   title: "StreamCast: Benchmarking MLLMs for Future Prediction in Interactive Livestreams"
+  short_title: "StreamCast"
   venue: ICLR 2027
   role: Co-first Author
   url: https://openreview.net/forum?id=7LUU7dOK8Q
 
 - year: 2027
   title: "MemeAegis: Self-Improving Agentic Reasoning over Harmful Associations for Controllable Meme Detoxification"
+  short_title: "MemeAegis"
   venue: AAAI 2027
   role: Corresponding Author
   url: /publications/#memeaegis-self-improving-agentic-reasoning-over-harmful-associations-for-controllable-meme-detoxification
@@ -13,72 +15,84 @@
 
 - year: 2026
   title: "EXPLAINHM++: Explainable Harmful Meme Detection with Retrieval-Augmented Debate between Large Multimodal Models"
+  short_title: "EXPLAINHM++"
   venue: TKDE 2026
   role: First Author
   url: https://doi.org/10.1109/TKDE.2025.3637552
 
 - year: 2026
   title: "GOAT-Bench: Safety Insights to Large Multimodal Models through Meme-Based Social Abuse"
+  short_title: "GOAT-Bench"
   venue: TIST 2026
   role: First Author
   url: https://doi.org/10.1145/3729239
 
 - year: 2025
   title: "FACT-AUDIT: An Adaptive Multi-Agent Framework for Dynamic Fact-Checking Evaluation of Large Language Models"
+  short_title: "FACT-AUDIT"
   venue: ACL 2025
   role: First Author
   url: https://arxiv.org/pdf/2502.17924
 
 - year: 2025
   title: "AdamMeme: Adaptively Probe the Reasoning Capacity of Multimodal Large Language Models on Harmfulness"
+  short_title: "AdamMeme"
   venue: ACL 2025
   role: Corresponding Author
   url: https://aclanthology.org/2025.acl-long.213.pdf
 
 - year: 2025
   title: "MemeArena: Automating Context-Aware Unbiased Evaluation of Harmfulness Understanding for Multimodal Large Language Models"
+  short_title: "MemeArena"
   venue: EMNLP 2025 (Oral)
   role: Corresponding Author
   url: https://aclanthology.org/2025.emnlp-main.890.pdf
 
 - year: 2024
   title: "Towards Explainable Harmful Meme Detection through Multimodal Debate between Large Language Models"
+  short_title: "Multimodal Debate"
   venue: WWW 2024 (Oral)
   role: First Author
   url: https://dl.acm.org/doi/pdf/10.1145/3589334.3645381
 
 - year: 2024
   title: "CofiPara: A Coarse-to-fine Paradigm for Multimodal Sarcasm Target Identification with Large Multimodal Models"
+  short_title: "CofiPara"
   venue: ACL 2024
   role: Co-first Author
   url: https://aclanthology.org/2024.acl-long.522.pdf
 
 - year: 2024
   title: "Towards Low-Resource Harmful Meme Detection with LMM Agents"
+  short_title: "LMM Agents"
   venue: EMNLP 2024
   role: Corresponding Author
   url: https://aclanthology.org/2024.emnlp-main.136.pdf
 
 - year: 2023
   title: "Zero-Shot Rumor Detection with Propagation Structure via Prompt Learning"
+  short_title: "Response-Aware Prompting"
   venue: AAAI 2023
   role: First Author
   url: https://dl.acm.org/doi/abs/10.1609/aaai.v37i4.25651
 
 - year: 2023
   title: "Beneath the Surface: Unveiling Harmful Memes with Multimodal Reasoning Distilled from Large Language Models"
+  short_title: "Beneath the Surface"
   venue: EMNLP 2023 (Findings)
   role: First Author
   url: https://aclanthology.org/2023.findings-emnlp.611.pdf
 
 - year: 2022
   title: "Detect Rumors in Microblog Posts for Low-Resource Domains via Adversarial Contrastive Learning"
+  short_title: "Adversarial Contrastive Learning"
   venue: NAACL 2022 (Findings)
   role: First Author
   url: https://aclanthology.org/2022.findings-naacl.194.pdf
 
 - year: 2021
   title: "Rumor Detection on Twitter with Claim-Guided Hierarchical Graph Attention Networks"
+  short_title: "Claim-Guided Graph Attention"
   venue: EMNLP 2021
   role: First Author
   url: https://aclanthology.org/2021.emnlp-main.786.pdf
