@@ -19,6 +19,8 @@ areas:
     topics:
       - name: Reasoning and explanation in memes
         papers: [EXPLAINHM++, Multimodal Debate, Beneath the Surface]
+      - name: Low-resource harmful meme detection
+        papers: [LMM Agents]
       - name: Controllable meme detoxification
         papers: [MemeAegis]
       - name: Identifying the target of sarcasm
@@ -41,9 +43,9 @@ areas:
   - title: Social Computing
     description: Rumors often surface in communities or languages for which we have little labeled data. I study how patterns in online discussions can help us spot them early.
     topics:
+      - name: Zero-shot rumor detection
+        papers: [Response-Aware Prompting]
       - name: Low-resource rumor detection
-        papers: [Response-Aware Prompting, Adversarial Contrastive Learning]
+        papers: [Adversarial Contrastive Learning]
       - name: Modeling conversations around claims
         papers: [Claim-Guided Graph Attention]
-      - name: Low-resource harmful meme detection
-        papers: [LMM Agents]
