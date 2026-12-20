@@ -4,13 +4,17 @@ title: "Hongzhan Lin"
 seo_title: "Hongzhan Lin (林鸿展) | Research Fellow at NUS"
 author_profile: true
 site_variant: classic
-excerpt: "Hongzhan Lin is a Research Fellow at the National University of Singapore studying multimodal AI, online safety, and misinformation."
+excerpt: "Hongzhan Lin is a Research Fellow at the National University of Singapore working on multimodal reasoning, AI safety, and social computing."
 ---
+
+{% assign latest = site.data.research_interests.preprints | first %}
 
 ☀️About Me
 ======
 
-I am Hongzhan Lin (林鸿展), a Research Fellow at the [Centre for Trusted Internet and Community (CTIC)](https://ctic.nus.edu.sg/), National University of Singapore. I work closely with [Prof. Mong-Li Lee](https://www.comp.nus.edu.sg/~leeml/) (Director of CTIC), [Prof. Wynne Hsu](https://www.comp.nus.edu.sg/~whsu/) (Director of IDS), and [Prof. Tat-Seng Chua](https://www.comp.nus.edu.sg/~chuats/) (Director of NExT++).
+I am Hongzhan Lin (林鸿展), a Research Fellow at the [Centre for Trusted Internet and Community (CTIC)](https://ctic.nus.edu.sg/), National University of Singapore. {{ site.data.research_interests.statement }}
+
+I work closely with [Prof. Mong-Li Lee](https://www.comp.nus.edu.sg/~leeml/) (Director of CTIC), [Prof. Wynne Hsu](https://www.comp.nus.edu.sg/~whsu/) (Director of IDS), and [Prof. Tat-Seng Chua](https://www.comp.nus.edu.sg/~chuats/) (Director of NExT++).
 
 I received my PhD from the NLP Group at Hong Kong Baptist University in 2026, advised by [Prof. Jing Ma](https://majingcuhk.github.io/). From 2024 to 2025, I was a visiting PhD student at the [NExT++ Research Centre](https://www.nextcenter.org) at NUS under the guidance of [Prof. Tat-Seng Chua](https://www.comp.nus.edu.sg/~chuats/).
 
@@ -35,9 +39,9 @@ Before that, I earned my bachelor's and master's degrees from the PRIS Lab at Be
 📢Current Highlights
 ======
 
-- **Latest work:** [From Evidence to Action: How Tool-Using Agents Fail](https://safeact.github.io/)
+- **Latest work:** [{{ latest.title }}]({{ latest.project }})
 - **Community:** [ACM WebSci ’27](https://websci27.webscience.org), Web & Registration Chair
-- **Opportunities:** I welcome collaborations, NUS master and bachelor interns, and visiting PhD students interested in projects at CTIC. Remote collaboration is also welcome.
+- **Opportunities:** I welcome [research interns and visiting PhD students](/mentorship/) at CTIC, including NUS undergraduate and master's students. I am also open to remote collaborations.
 
 📚Academic Experience
 ======

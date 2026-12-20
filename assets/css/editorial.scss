@@ -273,6 +273,11 @@ body.scholar-site--home .scholar-pulse {
   backdrop-filter: blur(10px);
 }
 
+body.scholar-site--home .scholar-pulse__item strong {
+  white-space: normal;
+  text-wrap: balance;
+}
+
 body.scholar-site--home .scholar-pulse::before {
   position: absolute;
   top: -0.42rem;

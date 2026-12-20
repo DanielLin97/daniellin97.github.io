@@ -1,40 +1,49 @@
+headline: Multimodal Reasoning, AI Safety & Social Computing
+statement: >-
+  I study how AI systems use context to interpret what people share online.
+  My recent work asks what evidence an AI agent needs before it acts.
 intro: >-
-  I study how AI models interpret online content, from the interplay of images and captions
-  in memes to the conversations that form around a disputed claim.
+  My early work on rumors explored how replies to a post can help us assess a claim.
+  That interest in context now shapes my work on memes, livestreams, and the decisions AI agents make.
+preprints:
+  - short_title: "From Evidence to Action"
+    title: "From Evidence to Action: How Tool-Using Agents Fail"
+    venue: Preprint 2026
+    year: 2026
+    url: https://arxiv.org/abs/2610.07753
+    project: https://safeact.github.io/
 
 areas:
-  - title: Multimodal Harm Detection & Mitigation
-    description: A picture and a caption can each seem harmless on their own. I study what makes them harmful together and how to edit a meme to reduce that harm.
+  - title: Multimodal Reasoning
+    description: A photo and its caption can each seem harmless on their own. Can a model explain why the combination is hurtful?
     topics:
-      - name: Harmful meme detection via reasoning distillation
-        papers: [Beneath the Surface]
-      - name: Few-shot detection with multimodal agents
-        papers: [LMM Agents]
-      - name: Explaining harm through model debate
-        papers: [EXPLAINHM++, Multimodal Debate]
+      - name: Reasoning and explanation in memes
+        papers: [EXPLAINHM++, Multimodal Debate, Beneath the Surface]
+      - name: Identifying the target of sarcasm
+        papers: [CofiPara]
+      - name: Predicting what happens next in a livestream
+        papers: [StreamCast]
+
+  - title: AI Safety & Evaluation
+    description: An agent can issue the right refund after checking the wrong transaction. I design tests that catch mistakes hidden by a correct result.
+    topics:
+      - name: Safety of tool-using agents
+        papers: [From Evidence to Action]
+      - name: Multimodal safety benchmarks
+        papers: [GOAT-Bench]
+      - name: Context-aware and adaptive safety evaluation
+        papers: [MemeArena, AdamMeme]
+      - name: Fact-checking evaluation
+        papers: [FACT-AUDIT]
       - name: Controllable meme detoxification
         papers: [MemeAegis]
 
-  - title: AI Safety & Evaluation
-    description: I test which forms of abuse models overlook, how their judgments vary across perspectives, and how well they justify a fact-check.
+  - title: Social Computing
+    description: Rumors often surface in communities or languages for which we have little labeled data. I study how patterns in online discussions can help us spot them early.
     topics:
-      - name: Benchmarking abuse recognition in memes
-        papers: [GOAT-Bench]
-      - name: Adaptive testing with challenging memes
-        papers: [AdamMeme]
-      - name: Evaluating harm across perspectives
-        papers: [MemeArena]
-      - name: Auditing fact-checking verdicts and justifications
-        papers: [FACT-AUDIT]
-
-  - title: Social Computing & Information Integrity
-    description: I study how people respond to claims online, who a sarcastic post targets, and how interactions in a livestream help predict what happens next.
-    topics:
-      - name: Rumor detection from conversation graphs
-        papers: [Claim-Guided Graph Attention]
       - name: Low-resource rumor detection
         papers: [Response-Aware Prompting, Adversarial Contrastive Learning]
-      - name: Multimodal sarcasm target identification
-        papers: [CofiPara]
-      - name: Near-future prediction in interactive livestreams
-        papers: [StreamCast]
+      - name: Modeling conversations around claims
+        papers: [Claim-Guided Graph Attention]
+      - name: Low-resource harmful meme detection
+        papers: [LMM Agents]

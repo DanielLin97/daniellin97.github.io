@@ -6,9 +6,10 @@ layout: home
 author_profile: false
 site_variant: editorial
 body_class: scholar-site scholar-site--home
-excerpt: "Hongzhan Lin is a Research Fellow at the National University of Singapore studying multimodal AI, online safety, and misinformation."
+excerpt: "Hongzhan Lin is a Research Fellow at the National University of Singapore working on multimodal reasoning, AI safety, and social computing."
 ---
 
+{% assign latest = site.data.research_interests.preprints | first %}
 
 <section class="scholar-hero" aria-labelledby="hero-title">
   <div class="surreal-stage" aria-hidden="true">
@@ -23,8 +24,8 @@ excerpt: "Hongzhan Lin is a Research Fellow at the National University of Singap
   <div class="scholar-hero__copy">
     <p class="scholar-kicker"><span>Research Fellow at NUS</span><span>Singapore</span></p>
     <h1 id="hero-title">Hongzhan Lin <span lang="zh">林鸿展</span></h1>
-    <p class="scholar-hero__thesis">Multimodal AI for online trust and safety.</p>
-    <p class="scholar-hero__intro">I am a Research Fellow at the Centre for Trusted Internet and Community (CTIC), National University of Singapore.</p>
+    <p class="scholar-hero__thesis">{{ site.data.research_interests.headline | escape }}</p>
+    <p class="scholar-hero__intro">{{ site.data.research_interests.statement | escape }}</p>
     <div class="scholar-actions" aria-label="Primary links">
       <a class="scholar-button scholar-button--primary" href="https://scholar.google.com/citations?user=hOF1SLoAAAAJ">Google Scholar <span aria-hidden="true">&rarr;</span></a>
       <a class="scholar-button scholar-button--quiet" href="mailto:danielhzlin@nus.edu.sg">Email</a>
@@ -40,27 +41,27 @@ excerpt: "Hongzhan Lin is a Research Fellow at the National University of Singap
       </picture>
     </div>
     <div class="scholar-portrait__caption">
-      <p>Current appointment</p>
-      <strong>Research Fellow</strong>
+      <p>Affiliation</p>
+      <strong>Centre for Trusted Internet and Community</strong>
       <span>National University of Singapore</span>
     </div>
   </aside>
 </section>
 
 <section class="scholar-pulse" aria-label="Current academic highlights">
-  <a href="#appointments" class="scholar-pulse__item">
-    <span>Current</span>
-    <strong>Research Fellow at CTIC, NUS</strong>
-    <i aria-hidden="true">&rarr;</i>
-  </a>
-  <a href="https://safeact.github.io/" class="scholar-pulse__item">
+  <a href="{{ latest.project }}" class="scholar-pulse__item">
     <span>Latest work</span>
-    <strong>From Evidence to Action: How Tool-Using Agents Fail</strong>
+    <strong>{{ latest.title | escape }}</strong>
     <i aria-hidden="true">&nearr;</i>
+  </a>
+  <a href="/mentorship/" class="scholar-pulse__item">
+    <span>Mentorship</span>
+    <strong>Research opportunities at CTIC</strong>
+    <i aria-hidden="true">&rarr;</i>
   </a>
   <a href="https://websci27.webscience.org" class="scholar-pulse__item">
     <span>Community</span>
-    <strong>ACM WebSci ’27 Organiser</strong>
+    <strong>ACM WebSci ’27, Web &amp; Registration Chair</strong>
     <i aria-hidden="true">&nearr;</i>
   </a>
 </section>
@@ -99,8 +100,8 @@ excerpt: "Hongzhan Lin is a Research Fellow at the National University of Singap
     <p class="scholar-index">Opportunities</p>
     <h2 id="collaboration-title">Prospective students and collaborators</h2>
   </div>
-  <p>I welcome collaborations, NUS master and bachelor interns, and visiting PhD students interested in projects at CTIC. Remote collaboration is also welcome.</p>
-  <a href="mailto:danielhzlin@nus.edu.sg">Contact me <span aria-hidden="true">&rarr;</span></a>
+  <p>I welcome research interns and visiting PhD students at CTIC, including NUS undergraduate and master's students. I am also open to remote collaborations.</p>
+  <a href="/mentorship/">How to apply <span aria-hidden="true">&rarr;</span></a>
 </aside>
 
 <section class="scholar-section scholar-section--publications" id="publications" aria-labelledby="publications-title">

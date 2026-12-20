@@ -42,13 +42,11 @@ To apply, please email [danielhzlin@nus.edu.sg](mailto:danielhzlin@nus.edu.sg) w
 
 If you are a Computer Science student interested in working with me on Large Language Models, Trustworthy AI, Multimodal Machine Learning, or Online Trust and Safety, please email [danielhzlin@nus.edu.sg](mailto:danielhzlin@nus.edu.sg). Briefly introduce yourself in the email and attach your CV and a research proposal.
 
-I take mentorship seriously. My goal is to collaborate closely with mentees rather than merely assigning tasks. Depending on your background and interests, we can work together on:
+I like to start with a question you find interesting. We can narrow it down together, decide what evidence would answer it, and design a first experiment. My aim is for you to take ownership of the project, from interpreting unexpected results to writing a paper or releasing an open-source tool.
 
-* Impactful research projects
-* Open-source software applications
-* Recent advances in Multimodal ML, Online Trust and Safety, Information Retrieval, Fact-Checking, Large Language Models, Code Intelligence, and related areas
+For example, if you want to study fact-checking, try to find a case where a model reaches the right verdict for the wrong reason. How would you design a test that catches that mistake?
 
-I work closely with my academic partner [Ziyang Luo](https://chiyeunglaw.github.io/). If you want to get a sense of our work, you are welcome to read my papers.
+I also welcome projects on information retrieval, code intelligence, and related topics. I often collaborate with [Ziyang Luo](https://chiyeunglaw.github.io/). You can find examples of our work on my [research page](/publications/).
 
 Due to limited availability, I can only mentor a small number of students at the same time. Some mentees I have worked with are listed below.
 
