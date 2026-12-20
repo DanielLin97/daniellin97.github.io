@@ -29,7 +29,7 @@ areas:
     topics:
       - name: Automated fact-checking
         papers: [FACT-AUDIT]
-      - name: Zero-shot and low-resource rumor detection
+      - name: Low-resource rumor detection
         papers: [Response-Aware Prompting, Adversarial Contrastive Learning]
       - name: Social context modeling
         papers: [Claim-Guided Graph Attention]
