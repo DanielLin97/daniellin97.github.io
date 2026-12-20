@@ -1,35 +1,40 @@
 intro: >-
-  I study how AI models interpret what people share online.
-  For example, how can a model tell that a meme is harmful when the image and its caption
-  each seem harmless on their own?
+  I study how AI models interpret online content, from the interplay of images and captions
+  in memes to the conversations that form around a disputed claim.
 
 areas:
-  - title: Multimodal Intelligence
-    description: I study how models combine visual and verbal cues to interpret sarcasm, explain a meme, or anticipate what happens next in a livestream.
+  - title: Multimodal Harm Detection & Mitigation
+    description: A picture and a caption can each seem harmless on their own. I study what makes them harmful together and how to edit a meme to reduce that harm.
     topics:
-      - name: Video understanding and forecasting
-        papers: [StreamCast]
-      - name: Social reasoning and sarcasm
-        papers: [CofiPara]
-      - name: Explaining implicit harm in memes
-        papers: [EXPLAINHM++, Multimodal Debate, Beneath the Surface]
-
-  - title: AI Safety & Evaluation
-    description: I test when models miss harmful content and study how to make a meme less harmful while preserving its message.
-    topics:
-      - name: Safety evaluation
-        papers: [GOAT-Bench, MemeArena, AdamMeme]
-      - name: Low-resource harm detection
+      - name: Harmful meme detection via reasoning distillation
+        papers: [Beneath the Surface]
+      - name: Few-shot detection with multimodal agents
         papers: [LMM Agents]
+      - name: Explaining harm through model debate
+        papers: [EXPLAINHM++, Multimodal Debate]
       - name: Controllable meme detoxification
         papers: [MemeAegis]
 
-  - title: Social Computing & Information Integrity
-    description: My work on rumors looks at how people respond to a claim as it spreads. I also study how well language models check facts.
+  - title: AI Safety & Evaluation
+    description: I test which forms of abuse models overlook, how their judgments vary across perspectives, and how well they justify a fact-check.
     topics:
-      - name: Automated fact-checking
+      - name: Benchmarking abuse recognition in memes
+        papers: [GOAT-Bench]
+      - name: Adaptive testing with challenging memes
+        papers: [AdamMeme]
+      - name: Evaluating harm across perspectives
+        papers: [MemeArena]
+      - name: Auditing fact-checking verdicts and justifications
         papers: [FACT-AUDIT]
+
+  - title: Social Computing & Information Integrity
+    description: I study how people respond to claims online, who a sarcastic post targets, and how interactions in a livestream help predict what happens next.
+    topics:
+      - name: Rumor detection from conversation graphs
+        papers: [Claim-Guided Graph Attention]
       - name: Low-resource rumor detection
         papers: [Response-Aware Prompting, Adversarial Contrastive Learning]
-      - name: Social context modeling
-        papers: [Claim-Guided Graph Attention]
+      - name: Multimodal sarcasm target identification
+        papers: [CofiPara]
+      - name: Near-future prediction in interactive livestreams
+        papers: [StreamCast]
