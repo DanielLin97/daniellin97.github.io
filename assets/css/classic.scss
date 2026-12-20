@@ -63,6 +63,10 @@ html[data-site-variant="classic"] body {
 }
 
 /* Body copy */
+html[data-site-variant="classic"] #research {
+  scroll-margin-top: 9rem;
+}
+
 html[data-site-variant="classic"] .page__content p,
 html[data-site-variant="classic"] .page__content li,
 html[data-site-variant="classic"] .page__content dd,

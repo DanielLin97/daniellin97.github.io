@@ -364,6 +364,10 @@ body.scholar-site--home .research-card:nth-child(3) {
   transform: rotate(0.7deg);
 }
 
+body.scholar-site--home .research-card h3 {
+  text-wrap: balance;
+}
+
 body.scholar-site--home .research-card h3,
 body.scholar-site--home .research-card p,
 body.scholar-site--home .research-topics {

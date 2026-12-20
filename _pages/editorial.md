@@ -1,12 +1,12 @@
 ---
 permalink: /editorial/
 title: "Hongzhan Lin"
-seo_title: "Hongzhan Lin (林鸿展) | Research Fellow at NUS · Trustworthy NLP & Multimodal AI"
+seo_title: "Hongzhan Lin (林鸿展) | Research Fellow at NUS"
 layout: home
 author_profile: false
 site_variant: editorial
 body_class: scholar-site scholar-site--home
-excerpt: "Hongzhan Lin is a Research Fellow at the National University of Singapore working on natural language processing, multimodal reasoning, and social computing."
+excerpt: "Hongzhan Lin is a Research Fellow at the National University of Singapore studying multimodal AI, online safety, and misinformation."
 ---
 
 
@@ -23,8 +23,8 @@ excerpt: "Hongzhan Lin is a Research Fellow at the National University of Singap
   <div class="scholar-hero__copy">
     <p class="scholar-kicker"><span>Research Fellow at NUS</span><span>Singapore</span></p>
     <h1 id="hero-title">Hongzhan Lin <span lang="zh">林鸿展</span></h1>
-    <p class="scholar-hero__thesis">Trustworthy NLP, multimodal reasoning, and social computing.</p>
-    <p class="scholar-hero__intro">I am a Research Fellow at the Centre for Trusted Internet and Community (CTIC), National University of Singapore. My work sits at the intersection of natural language processing, multimodal reasoning, and social computing.</p>
+    <p class="scholar-hero__thesis">Multimodal AI for online trust and safety.</p>
+    <p class="scholar-hero__intro">I am a Research Fellow at the Centre for Trusted Internet and Community (CTIC), National University of Singapore.</p>
     <div class="scholar-actions" aria-label="Primary links">
       <a class="scholar-button scholar-button--primary" href="https://scholar.google.com/citations?user=hOF1SLoAAAAJ">Google Scholar <span aria-hidden="true">&rarr;</span></a>
       <a class="scholar-button scholar-button--quiet" href="mailto:danielhzlin@nus.edu.sg">Email</a>
@@ -81,9 +81,10 @@ excerpt: "Hongzhan Lin is a Research Fellow at the National University of Singap
   <div class="scholar-section__heading">
     <p class="scholar-index">Research</p>
     <h2 id="research-title">Research interests</h2>
+    <p>{{ site.data.research_interests.intro | escape }}</p>
   </div>
   <div class="research-grid">
-    {% for area in site.data.research_interests %}
+    {% for area in site.data.research_interests.areas %}
     <article class="research-card">
       <h3>{{ area.title | escape }}</h3>
       <p>{{ area.description | escape }}</p>

@@ -4,7 +4,7 @@ title: "Hongzhan Lin"
 seo_title: "Hongzhan Lin (林鸿展) | Research Fellow at NUS"
 author_profile: true
 site_variant: classic
-excerpt: "Hongzhan Lin is a Research Fellow at the National University of Singapore working on natural language processing, multimodal reasoning, and social computing."
+excerpt: "Hongzhan Lin is a Research Fellow at the National University of Singapore studying multimodal AI, online safety, and misinformation."
 ---
 
 ☀️About Me
@@ -19,8 +19,10 @@ Before that, I earned my bachelor's and master's degrees from the PRIS Lab at Be
 🔬Research Interests
 ======
 
-<ul id="research">
-  {% for area in site.data.research_interests %}
+<p id="research">{{ site.data.research_interests.intro | escape }}</p>
+
+<ul>
+  {% for area in site.data.research_interests.areas %}
   <li>
     <strong>{{ area.title | escape }}:</strong> {{ area.description | escape }}
     {% include research-topics.html topics=area.topics %}
