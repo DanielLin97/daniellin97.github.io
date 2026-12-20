@@ -19,6 +19,8 @@ areas:
     topics:
       - name: Reasoning and explanation in memes
         papers: [EXPLAINHM++, Multimodal Debate, Beneath the Surface]
+      - name: Controllable meme detoxification
+        papers: [MemeAegis]
       - name: Identifying the target of sarcasm
         papers: [CofiPara]
       - name: Predicting what happens next in a livestream
@@ -35,8 +37,6 @@ areas:
         papers: [MemeArena, AdamMeme]
       - name: Fact-checking evaluation
         papers: [FACT-AUDIT]
-      - name: Controllable meme detoxification
-        papers: [MemeAegis]
 
   - title: Social Computing
     description: Rumors often surface in communities or languages for which we have little labeled data. I study how patterns in online discussions can help us spot them early.
