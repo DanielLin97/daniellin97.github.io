@@ -1,11 +1,11 @@
-headline: Multimodal Reasoning, AI Safety & Social Computing
+headline: Multimodal Social Intelligence & AI Safety
 statement: >-
-  I study how AI systems use context to interpret what people share online.
-  My recent work asks what evidence an AI agent needs before it acts.
+  I study how AI systems interpret social cues in text, images, and video.
+  I also develop ways to test whether the evidence available to a model justifies its decisions.
 intro: >-
-  My research lies at the intersection of multimodal reasoning, AI safety, and social computing.
-  I am particularly interested in how AI systems reason about implicit information, draw on
-  contextual evidence, and make reliable decisions in complex social environments.
+  My early work on rumors examined how replies to a post can help us assess a claim.
+  In memes, the key to understanding harm often lies in how a caption changes the meaning of an image.
+  My recent work asks a related question about AI agents: what evidence should an agent check before it acts?
 preprints:
   - short_title: "From Evidence to Action"
     title: "From Evidence to Action: How Tool-Using Agents Fail"
@@ -16,7 +16,7 @@ preprints:
 
 areas:
   - title: Multimodal Reasoning
-    description: Understanding implicit semantics and temporal dynamics across language, vision, and social contexts.
+    description: Inferring implicit meaning from images and language, and anticipating how interactions unfold in video.
     topics:
       - name: Explainable Multimodal Reasoning
         papers: [EXPLAINHM++, Multimodal Debate, Beneath the Surface]
@@ -30,7 +30,7 @@ areas:
         papers: [StreamCast]
 
   - title: AI Safety & Evaluation
-    description: Assessing the safety and reliability of foundation models and autonomous agents.
+    description: Testing whether models recognize social harm and whether their judgments and actions are supported by evidence.
     topics:
       - name: Tool-Using Agent Safety
         papers: [From Evidence to Action]
@@ -42,7 +42,7 @@ areas:
         papers: [FACT-AUDIT]
 
   - title: Social Computing
-    description: Modeling social interactions and information propagation for misinformation detection.
+    description: Using conversation patterns to detect rumors across topics and languages with little or no labeled data.
     topics:
       - name: Zero-Shot Rumor Detection
         papers: [Response-Aware Prompting]

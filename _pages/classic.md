@@ -4,7 +4,7 @@ title: "Hongzhan Lin"
 seo_title: "Hongzhan Lin (林鸿展) | Research Fellow at NUS"
 author_profile: true
 site_variant: classic
-excerpt: "Hongzhan Lin is a Research Fellow at the National University of Singapore working on multimodal reasoning, AI safety, and social computing."
+excerpt: "Hongzhan Lin is a Research Fellow at the National University of Singapore studying multimodal social intelligence and AI safety."
 ---
 
 {% assign latest = site.data.research_interests.preprints | first %}
@@ -12,7 +12,9 @@ excerpt: "Hongzhan Lin is a Research Fellow at the National University of Singap
 ☀️About Me
 ======
 
-I am Hongzhan Lin (林鸿展), a Research Fellow at the [Centre for Trusted Internet and Community (CTIC)](https://ctic.nus.edu.sg/), National University of Singapore. {{ site.data.research_interests.statement }}
+I am Hongzhan Lin (林鸿展), a Research Fellow at the [Centre for Trusted Internet and Community (CTIC)](https://ctic.nus.edu.sg/), National University of Singapore.
+
+My research focuses on **multimodal social intelligence and AI safety**. {{ site.data.research_interests.statement }}
 
 I work closely with [Prof. Mong-Li Lee](https://www.comp.nus.edu.sg/~leeml/) (Director of CTIC), [Prof. Wynne Hsu](https://www.comp.nus.edu.sg/~whsu/) (Director of IDS), and [Prof. Tat-Seng Chua](https://www.comp.nus.edu.sg/~chuats/) (Director of NExT++).
 
