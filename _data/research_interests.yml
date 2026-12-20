@@ -3,8 +3,9 @@ statement: >-
   I study how AI systems use context to interpret what people share online.
   My recent work asks what evidence an AI agent needs before it acts.
 intro: >-
-  My early work on rumors explored how replies to a post can help us assess a claim.
-  That interest in context now shapes my work on memes, livestreams, and the decisions AI agents make.
+  My research lies at the intersection of multimodal reasoning, AI safety, and social computing.
+  I am particularly interested in how AI systems reason about implicit information, draw on
+  contextual evidence, and make reliable decisions in complex social environments.
 preprints:
   - short_title: "From Evidence to Action"
     title: "From Evidence to Action: How Tool-Using Agents Fail"
@@ -15,37 +16,37 @@ preprints:
 
 areas:
   - title: Multimodal Reasoning
-    description: A photo and its caption can each seem harmless on their own. Can a model explain why the combination is hurtful?
+    description: Understanding implicit semantics and temporal dynamics across language, vision, and social contexts.
     topics:
-      - name: Reasoning and explanation in memes
+      - name: Explainable Multimodal Reasoning
         papers: [EXPLAINHM++, Multimodal Debate, Beneath the Surface]
-      - name: Low-resource harmful meme detection
+      - name: Low-Resource Harmful Meme Detection
         papers: [LMM Agents]
-      - name: Controllable meme detoxification
+      - name: Controllable Meme Detoxification
         papers: [MemeAegis]
-      - name: Identifying the target of sarcasm
+      - name: Multimodal Sarcasm Target Identification
         papers: [CofiPara]
-      - name: Predicting what happens next in a livestream
+      - name: Multimodal Future Prediction
         papers: [StreamCast]
 
   - title: AI Safety & Evaluation
-    description: An agent can issue the right refund after checking the wrong transaction. I design tests that catch mistakes hidden by a correct result.
+    description: Assessing the safety and reliability of foundation models and autonomous agents.
     topics:
-      - name: Safety of tool-using agents
+      - name: Tool-Using Agent Safety
         papers: [From Evidence to Action]
-      - name: Multimodal safety benchmarks
+      - name: Multimodal Safety Benchmarking
         papers: [GOAT-Bench]
-      - name: Context-aware and adaptive safety evaluation
+      - name: Adaptive and Context-Aware Evaluation
         papers: [MemeArena, AdamMeme]
-      - name: Fact-checking evaluation
+      - name: Fact-Checking Evaluation
         papers: [FACT-AUDIT]
 
   - title: Social Computing
-    description: Rumors often surface in communities or languages for which we have little labeled data. I study how patterns in online discussions can help us spot them early.
+    description: Modeling social interactions and information propagation for misinformation detection.
     topics:
-      - name: Zero-shot rumor detection
+      - name: Zero-Shot Rumor Detection
         papers: [Response-Aware Prompting]
-      - name: Low-resource rumor detection
+      - name: Low-Resource Rumor Detection
         papers: [Adversarial Contrastive Learning]
-      - name: Modeling conversations around claims
+      - name: Conversation Graph Modeling
         papers: [Claim-Guided Graph Attention]

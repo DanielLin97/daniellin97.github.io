@@ -25,7 +25,7 @@ Before that, I earned my bachelor's and master's degrees from the PRIS Lab at Be
 
 <p id="research">{{ site.data.research_interests.intro | escape }}</p>
 
-<ul>
+<ul class="research-areas">
   {% for area in site.data.research_interests.areas %}
   <li>
     <strong>{{ area.title | escape }}:</strong> {{ area.description | escape }}

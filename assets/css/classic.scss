@@ -65,6 +65,41 @@ html[data-site-variant="classic"] body {
 /* Body copy */
 html[data-site-variant="classic"] #research {
   scroll-margin-top: 9rem;
+  margin-bottom: 0.85em;
+}
+
+html[data-site-variant="classic"] .page__content .research-areas {
+  padding-left: 1.35em;
+
+  > li {
+    margin-bottom: 1.05em;
+  }
+
+  > li > strong {
+    font-weight: 700;
+    color: #243345;
+  }
+
+  .research-topics {
+    margin: 0.3em 0 0;
+    padding-left: 1.45em;
+  }
+
+  .research-topics li {
+    margin: 0.12em 0;
+  }
+
+  a {
+    text-underline-offset: 0.14em;
+  }
+
+  @media (max-width: 600px) {
+    padding-left: 1em;
+
+    > li > strong { display: block; }
+    .research-topics { padding-left: 1.1em; }
+    .research-topics li { margin: 0.45em 0; }
+  }
 }
 
 html[data-site-variant="classic"] .page__content p,
