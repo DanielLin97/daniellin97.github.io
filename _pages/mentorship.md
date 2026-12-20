@@ -34,13 +34,13 @@ Ideal candidates should:
 
 CTIC is a research center led by Prof. Lee Mong Li. This opportunity is especially suitable for students who hope to gain hands-on research experience in LLM agents, trustworthy AI, and online trust and safety, with the potential to contribute to research prototypes and academic publications.
 
-If you are interested, please send your CV and a brief self-introduction to [danielhzlin@nus.edu.sg](mailto:danielhzlin@nus.edu.sg).
+To apply, please email [danielhzlin@nus.edu.sg](mailto:danielhzlin@nus.edu.sg) with a brief self-introduction and attach your CV and a research proposal.
 
 </section>
 
 ## General Mentorship
 
-If you are a Computer Science student interested in working with me on topics related to Large Language Models, Trustworthy AI, Multimodal Machine Learning, or Online Trust and Safety, please feel free to reach out with your CV via email.
+If you are a Computer Science student interested in working with me on Large Language Models, Trustworthy AI, Multimodal Machine Learning, or Online Trust and Safety, please email [danielhzlin@nus.edu.sg](mailto:danielhzlin@nus.edu.sg). Briefly introduce yourself in the email and attach your CV and a research proposal.
 
 I take mentorship seriously. My goal is to collaborate closely with mentees rather than merely assigning tasks. Depending on your background and interests, we can work together on:
 
