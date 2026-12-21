@@ -9,6 +9,10 @@ excerpt: "Team projects and surveys by Hongzhan Lin and collaborators, with code
 
 ## Team Projects
 
+- ### ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments
+  ARC-AGI-3D Team<br>
+  [arXiv:2612.28817](https://arxiv.org/abs/2612.28817) &middot; [Project page](https://www.cardinal-agi.com/benchmark/arc-agi-3d) &middot; [Code](https://github.com/Tulirous/ARC-AGI-3D)
+
 - ### AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?
   AAAWorld Team<br>
   [arXiv:2611.38800](https://arxiv.org/abs/2611.38800) &middot; [Project page](https://bench.cardinal-agi.com/aaaworld/) &middot; [Code](https://github.com/InfRec-Cardinal/AAAWorld)
