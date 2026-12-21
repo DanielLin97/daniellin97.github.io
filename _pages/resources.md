@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: "Resources"
+title: "Open Science"
 permalink: /resources/
 author_profile: true
 body_class: scholar-site scholar-site--archive-page scholar-site--resources
@@ -46,6 +46,8 @@ excerpt: "Team projects and surveys by Hongzhan Lin and collaborators, with code
 - ### From Storage to Experience: A Survey on the Evolution of LLM Agent Memory Mechanisms
   Jinghao Luo, Yuchen Tian, Chuxue Cao, Ziyang Luo, **Hongzhan Lin**, Kaixin Li, Chuyi Kong, Ruichao Yang, Jing Ma<br>
   **ACL 2026 (Findings)** &middot; [Paper](https://aclanthology.org/2026.findings-acl.2069/) &middot; [Reading list](https://github.com/FeishuLuo/Evolving-LLM-Agent-Memory-Survey)
+
+## Community Impact
 
 As of December 2026, the open-source projects I helped build have earned nearly **3,000 GitHub stars**. Our models and datasets have been downloaded more than **3.3 million times** on Hugging Face.
 
