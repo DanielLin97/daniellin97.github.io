@@ -22,7 +22,6 @@ areas:
     description: Inferring implicit meaning from images and language, and anticipating how interactions unfold in video.
     topics:
       - name: Explainable Multimodal Reasoning
-        show_full_venue: true
         papers: [EXPLAINHM++, Multimodal Debate, Beneath the Surface]
       - name: Low-Resource Harmful Meme Detection
         papers: [LMM Agents]
