@@ -52,19 +52,19 @@ Due to limited availability, I can only mentor a small number of students at the
 
 ## Current and Past Mentees
 
-* Shidong Cao, PhD student from Hong Kong Baptist University (HKBU). Finished project: *"DiffCoT: Diffusion-styled Chain-of-Thought Reasoning in LLMs."* Accepted by ACL 2026 Findings.
+* Shidong Cao, PhD student from Hong Kong Baptist University (HKBU). [ACL&nbsp;2026&nbsp;(Findings)](https://aclanthology.org/2026.findings-acl.1939/ "DiffCoT: Diffusion-styled Chain-of-Thought Reasoning in LLMs")
 
-* Jinghao Luo, master's student from South China Normal University (SCNU). Finished project: *"From Storage to Experience: A Survey on the Evolution of LLM Agent Memory Mechanisms."* Accepted by ACL 2026 Findings.
+* Jinghao Luo, master's student from South China Normal University (SCNU). [ACL&nbsp;2026&nbsp;(Findings)](https://aclanthology.org/2026.findings-acl.2069/ "From Storage to Experience: A Survey on the Evolution of LLM Agent Memory Mechanisms")
 
-* Zixin Chen, PhD student from Hong Kong University of Science and Technology, Guangzhou (HKUSTGZ). Finished project: *"AdamMeme: Adaptively Probe the Reasoning Capacity of Multimodal Large Language Models on Harmfulness."* Accepted by ACL 2025 conference.
+* Zixin Chen, PhD student from Hong Kong University of Science and Technology, Guangzhou (HKUSTGZ). [ACL&nbsp;2025](https://aclanthology.org/2025.acl-long.213/ "AdamMeme: Adaptively Probe the Reasoning Capacity of Multimodal Large Language Models on Harmfulness")
 
-* Gailun Zeng, PhD student from Beijing Normal-Hong Kong Baptist University (BNBU). Finished project: *"MM-CRITIC: A Holistic Evaluation of Large Multimodal Models as Multimodal Critique."* Accepted by EMNLP 2025 Findings.
+* Gailun Zeng, PhD student from Beijing Normal-Hong Kong Baptist University (BNBU). [EMNLP&nbsp;2025&nbsp;(Findings)](https://aclanthology.org/2025.findings-emnlp.733/ "MM-CRITIC: A Holistic Evaluation of Large Multimodal Models as Multimodal Critique")
 
-* Yuwei Zhao, master’s student from Beihang University (BUAA). Finished project: *"CodeJudge-Eval: Can Large Language Models be Good Judges in Code Understanding?"* Accepted by COLING 2025 conference.
+* Yuwei Zhao, master’s student from Beihang University (BUAA). [COLING&nbsp;2025](https://aclanthology.org/2025.coling-main.7/ "CodeJudge-Eval: Can Large Language Models be Good Judges in Code Understanding?")
 
-* Shengkang Wang, master’s student from Beijing University of Posts and Telecommunications (BUPT). Finished project: *"MFC-Bench: Benchmarking Multimodal Fact-Checking with Large Vision-Language Models."* Accepted by ICLR 2025 workshop.
+* Shengkang Wang, master’s student from Beijing University of Posts and Telecommunications (BUPT). [ICLR&nbsp;2025&nbsp;(Workshop)](https://arxiv.org/abs/2406.11288 "MFC-Bench: Benchmarking Multimodal Fact-Checking with Large Vision-Language Models")
 
-* Jianzhao Huang, master’s student from Beijing University of Posts and Telecommunications (BUPT). Finished project: *"Towards Low-Resource Harmful Meme Detection with LMM Agents."* Accepted by EMNLP 2024 conference.
+* Jianzhao Huang, master’s student from Beijing University of Posts and Telecommunications (BUPT). [EMNLP&nbsp;2024](https://aclanthology.org/2024.emnlp-main.136/ "Towards Low-Resource Harmful Meme Detection with LMM Agents")
 
-* Liangliang Chen, master’s student from Beijing University of Posts and Telecommunications (BUPT). Finished project: *"Dual-Scale Interest Extraction Framework with Self-Supervision for Sequential Recommendation."* Accepted by ECAI 2023 conference.
+* Liangliang Chen, master’s student from Beijing University of Posts and Telecommunications (BUPT). [ECAI&nbsp;2023&nbsp;(Oral)](https://arxiv.org/abs/2310.10025 "Dual-Scale Interest Extraction Framework with Self-Supervision for Sequential Recommendation")
 
