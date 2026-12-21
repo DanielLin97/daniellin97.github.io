@@ -8,8 +8,8 @@ main:
   - title: "Research"
     url: /publications/
 
-  # - title: "Researches"
-  #   url: /Researches/
+  - title: "Resources"
+    url: /resources/
 
   - title: "Mentorship"
     url: /mentorship/
