@@ -52,13 +52,13 @@ Due to limited availability, I can only mentor a small number of students at the
 
 ## Current and Past Mentees
 
-* Shidong Cao, PhD student from Hong Kong Baptist University (HKBU). Finished work: [ACL&nbsp;2026&nbsp;(Findings)](https://aclanthology.org/2026.findings-acl.1939/ "DiffCoT: Diffusion-styled Chain-of-Thought Reasoning in LLMs")
-
-* Jinghao Luo, master's student from South China Normal University (SCNU). Finished work: [ACL&nbsp;2026&nbsp;(Findings)](https://aclanthology.org/2026.findings-acl.2069/ "From Storage to Experience: A Survey on the Evolution of LLM Agent Memory Mechanisms")
-
 * Zixin Chen, PhD student from Hong Kong University of Science and Technology, Guangzhou (HKUSTGZ). Finished work: [ACL&nbsp;2024](https://aclanthology.org/2024.acl-long.522/ "CofiPara: A Coarse-to-fine Paradigm for Multimodal Sarcasm Target Identification with Large Multimodal Models"), [ACL&nbsp;2025](https://aclanthology.org/2025.acl-long.213/ "AdamMeme: Adaptively Probe the Reasoning Capacity of Multimodal Large Language Models on Harmfulness"), [EMNLP&nbsp;2025&nbsp;(Oral)](https://aclanthology.org/2025.emnlp-main.890/ "MemeArena: Automating Context-Aware Unbiased Evaluation of Harmfulness Understanding for Multimodal Large Language Models"), [ICLR&nbsp;2027](https://openreview.net/forum?id=7LUU7dOK8Q "StreamCast: Benchmarking MLLMs for Future Prediction in Interactive Livestreams")
 
-* Gailun Zeng, PhD student from Beijing Normal-Hong Kong Baptist University (BNBU). Finished work: [EMNLP&nbsp;2025&nbsp;(Findings)](https://aclanthology.org/2025.findings-emnlp.733/ "MM-CRITIC: A Holistic Evaluation of Large Multimodal Models as Multimodal Critique")
+* Shidong Cao, PhD student from Hong Kong Baptist University (HKBU). Finished work: [ACL&nbsp;2026&nbsp;(Findings)](https://aclanthology.org/2026.findings-acl.1939/ "DiffCoT: Diffusion-styled Chain-of-Thought Reasoning in LLMs")
+
+* Gailun Zeng, PhD student from Beijing Normal-Hong Kong Baptist University (BNBU). Finished work: [EMNLP&nbsp;2025&nbsp;(Findings)](https://aclanthology.org/2025.findings-emnlp.733/ "MM-CRITIC: A Holistic Evaluation of Large Multimodal Models as Multimodal Critique"), [AAAI&nbsp;2027](/publications/#memeaegis-self-improving-agentic-reasoning-over-harmful-associations-for-controllable-meme-detoxification "MemeAegis: Self-Improving Agentic Reasoning over Harmful Associations for Controllable Meme Detoxification")
+
+* Jinghao Luo, master's student from South China Normal University (SCNU). Finished work: [ACL&nbsp;2026&nbsp;(Findings)](https://aclanthology.org/2026.findings-acl.2069/ "From Storage to Experience: A Survey on the Evolution of LLM Agent Memory Mechanisms")
 
 * Yuwei Zhao, master’s student from Beihang University (BUAA). Finished work: [COLING&nbsp;2025](https://aclanthology.org/2025.coling-main.7/ "CodeJudge-Eval: Can Large Language Models be Good Judges in Code Understanding?")
 
