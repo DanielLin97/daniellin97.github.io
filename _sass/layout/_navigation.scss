@@ -212,6 +212,23 @@
     .masthead__menu-item--lg {
       margin-right: auto;
     }
+
+    @include breakpoint($large) {
+      // Match the two sidebar columns and half-column inset in .archive and .page.
+      .masthead__menu-item--lg {
+        flex: 0 0 var(--nav-content-offset, #{span(2.5 of 12 wide)});
+        margin-right: 0;
+
+        a {
+          width: fit-content;
+        }
+      }
+
+      li:nth-child(2) a {
+        margin-left: 0;
+        padding-left: 0;
+      }
+    }
   }
 
   .visible-links {

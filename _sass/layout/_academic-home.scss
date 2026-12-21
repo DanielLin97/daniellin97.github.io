@@ -398,8 +398,23 @@ body.scholar-site--mentorship .archive a { text-decoration-color: rgba(173, 123,
 .mentorship-opportunity ol { margin: 0.8rem 0 1.5rem; padding-left: 1.45rem; }
 .mentorship-opportunity li + li { margin-top: 0.38rem; }
 
+@media screen and (min-width: 925px) {
+  .masthead__inner-wrap { max-width: 1280px !important; padding-inline: 1em; }
+}
+
+@media screen and (min-width: 925px) and (max-width: 1023px) {
+  .masthead__menu-item--lg { padding-right: 0; }
+  .site-brand__text small { display: none; }
+  .greedy-nav .visible-links li:first-child a { margin-right: 0; }
+}
+
 @media screen and (min-width: 1024px) {
-  body.scholar-site--archive-page #main { display: grid; grid-template-columns: 210px minmax(0, 1fr); column-gap: clamp(4rem, 6.5vw, 5.75rem); max-width: 1280px; }
+  :root {
+    --scholar-sidebar: 210px;
+    --scholar-column-gap: clamp(4rem, 6.5vw, 5.75rem);
+    --nav-content-offset: calc(var(--scholar-sidebar) + var(--scholar-column-gap));
+  }
+  body.scholar-site--archive-page #main { display: grid; grid-template-columns: var(--scholar-sidebar) minmax(0, 1fr); column-gap: var(--scholar-column-gap); max-width: 1280px; }
   body.scholar-site--archive-page .sidebar { position: sticky; top: 100px; float: none; width: auto; height: calc(100vh - 120px); padding-top: 0; }
   body.scholar-site--archive-page .archive { float: none; width: auto; margin: 0 0 2rem; padding: 0; }
 }
