@@ -7,7 +7,7 @@ body_class: scholar-site scholar-site--archive-page
 excerpt: "Team projects and surveys by Hongzhan Lin and collaborators, with code, models, and reading lists."
 ---
 
-I co-developed [ScreenSpot-Pro](https://arxiv.org/abs/2504.07981), a benchmark that tests whether models can locate interface elements in high-resolution screenshots of professional software. [OpenAI](https://openai.com/index/introducing-gpt-5-2/), [Google DeepMind](https://storage.googleapis.com/deepmind-media/gemini/gemini_3_pro_model_evaluation.pdf), and [Anthropic](https://assets.claude.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf#page=196) have used it to evaluate their multimodal models.
+I am also the core contributor of [ScreenSpot-Pro](https://arxiv.org/abs/2504.07981), a benchmark that tests whether models can locate interface elements in high-resolution screenshots of professional software. [OpenAI](https://openai.com/index/introducing-gpt-5-2/), [Google DeepMind](https://storage.googleapis.com/deepmind-media/gemini/gemini_3_pro_model_evaluation.pdf), and [Anthropic](https://assets.claude.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf#page=196) have used it to evaluate their multimodal models.
 
 As of December 2026, the open-source projects I helped build have earned nearly **3,000 GitHub stars**. Our models and datasets have been downloaded more than **3.3 million times** on Hugging Face.
 
