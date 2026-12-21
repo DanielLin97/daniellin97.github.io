@@ -3,7 +3,7 @@ layout: archive
 title: "Resources"
 permalink: /resources/
 author_profile: true
-body_class: scholar-site scholar-site--archive-page
+body_class: scholar-site scholar-site--archive-page scholar-site--resources
 excerpt: "Team projects and surveys by Hongzhan Lin and collaborators, with code, models, and reading lists."
 ---
 
