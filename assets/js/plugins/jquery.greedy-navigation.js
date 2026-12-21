@@ -27,12 +27,9 @@ function updateNav() {
       // Move item to the hidden list
       $vlinks.children('*:not(.masthead__menu-item--lg)').last().prependTo($hlinks);
 
-      availableSpace = $btn.hasClass('hidden') ? $nav.width() : $nav.width() - $btn.width() - 30;
-      
-      // Show the dropdown btn
-      if($btn.hasClass('hidden')) {
-        $btn.removeClass('hidden');
-      }
+      // Reserve the button's space before deciding whether the next link fits.
+      $btn.removeClass('hidden');
+      availableSpace = $nav.width() - $btn.width() - 30;
     }
 
     // The visible list is not overflowing
