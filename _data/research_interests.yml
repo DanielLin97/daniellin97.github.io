@@ -7,8 +7,8 @@ intro: >-
   My work on rumors and memes asks how models interpret these cues and how we can
   evaluate the reasoning behind their judgments.
 goal: >-
-  My long-term goal is to build AI agents that can tell when they have enough evidence
-  to act and when they need to seek more information.
+  My long-term goal is to develop trustworthy AI systems that can interpret complex
+  social contexts, reason under uncertainty, and act safely in the real world.
 preprints:
   - short_title: "From Evidence to Action"
     title: "From Evidence to Action: How Tool-Using Agents Fail"
