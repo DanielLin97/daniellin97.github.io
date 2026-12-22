@@ -6,7 +6,7 @@ layout: home
 author_profile: false
 site_variant: editorial
 body_class: scholar-site scholar-site--home
-excerpt: "Hongzhan Lin is a Research Fellow at the National University of Singapore studying multimodal social intelligence and AI safety."
+excerpt: "Hongzhan Lin is a Research Fellow at the National University of Singapore studying multimodal social intelligence and trustworthy AI."
 ---
 
 {% assign latest = site.data.research_interests.preprints | first %}
