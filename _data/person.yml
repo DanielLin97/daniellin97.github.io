@@ -32,4 +32,3 @@ knows_about:
 # Profiles that refer to the same person (add ORCID / Semantic Scholar / OpenReview here once confirmed).
 same_as:
   - https://scholar.google.com/citations?user=hOF1SLoAAAAJ
-  - https://github.com/DanielLin97
