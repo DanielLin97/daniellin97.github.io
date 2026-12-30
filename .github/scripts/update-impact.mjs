@@ -3,32 +3,54 @@ import { writeFile } from 'node:fs/promises';
 // Only include project releases and companion repositories, not forks or models
 // that merely cite a paper. Regenerate the bundled snapshot after editing this list.
 const sources = {
-  github: [
-    'Tulirous/ARC-AGI-3D',
-    'InfRec-Cardinal/AAAWorld',
-    'InfRec-Cardinal/The-Trinity',
-    'zhenye234/LLaSA_training',
-    'zhenye234/X-Codec-2.0',
-    'zhenye234/xcodec',
-    'zhenye234/Talker-T2AV',
-    'likaixin2000/ScreenSpot-Pro-GUI-Grounding',
-    'LongHorizonSWE/Awesome-LongHorizonSWE',
-    'PhysicalWorldAgent/Awesome-PhysicalWorldAgent',
-    'Physical2RSI/Awesome-Physical2RSI',
-    'Eurekaleo/awesome-ai-for-games',
-    'FeishuLuo/Evolving-LLM-Agent-Memory-Survey',
-    'DanielLin97/FACT-AUDIT',
-    'DanielLin97/GOAT-Bench',
-    'DanielLin97/ACLR4RUMOR-NAACL2022',
-    'HKBUNLP/ExplainHM-WWW2024',
-    'caoshidong66/safeact',
-    'caoshidong66/DiffCoT',
-    'viczxchen/AdamMeme',
-    'viczxchen/CofiPara',
-    'viczxchen/MemeArena',
-    'wskbest/MFC-Bench',
-    'CodeLLM-Research/CodeJudge-Eval'
-  ],
+  github: {
+    'Tulirous/ARC-AGI-3D': 'ARC-AGI-3D',
+    'InfRec-Cardinal/AAAWorld': 'AAAWorld',
+    'InfRec-Cardinal/The-Trinity': 'The Trinity',
+    'zhenye234/LLaSA_training': 'Llasa',
+    'zhenye234/X-Codec-2.0': 'Llasa',
+    'zhenye234/xcodec': 'X-Codec',
+    'zhenye234/Talker-T2AV': 'Talker-T2AV',
+    'likaixin2000/ScreenSpot-Pro-GUI-Grounding': 'ScreenSpot-Pro',
+    'LongHorizonSWE/Awesome-LongHorizonSWE': 'Long-Horizon SWE Survey',
+    'PhysicalWorldAgent/Awesome-PhysicalWorldAgent': 'Physical World Agents Survey',
+    'Physical2RSI/Awesome-Physical2RSI': 'Physical AI Survey',
+    'Eurekaleo/awesome-ai-for-games': 'AI for Games Survey',
+    'FeishuLuo/Evolving-LLM-Agent-Memory-Survey': 'Agent Memory Survey',
+    'DanielLin97/FACT-AUDIT': 'FACT-AUDIT',
+    'DanielLin97/GOAT-Bench': 'GOAT-Bench',
+    'DanielLin97/ACLR4RUMOR-NAACL2022': 'ACLR4RUMOR',
+    'HKBUNLP/ExplainHM-WWW2024': 'ExplainHM',
+    'caoshidong66/safeact': 'SafeAct',
+    'caoshidong66/DiffCoT': 'DiffCoT',
+    'viczxchen/AdamMeme': 'AdamMeme',
+    'viczxchen/CofiPara': 'CofiPara',
+    'viczxchen/MemeArena': 'MemeArena',
+    'wskbest/MFC-Bench': 'MFC-Bench',
+    'CodeLLM-Research/CodeJudge-Eval': 'CodeJudge-Eval',
+    'Nicozwy/CofCED': 'CofCED',
+    'wangbo9719/L-Defense_EFND': 'L-Defense',
+    'zhenye234/LLaSA_inference': 'Llasa',
+    'PengyaoYi/zeroRumor_AAAI': 'ZeroRumor',
+    'HKBUNLP/Mr.Harm-EMNLP2023': 'Mr.Harm',
+    'Eurekaleo/awesome-jev-survey': 'Jev Survey',
+    'Jianzhao-Huang/LoReHM': 'LoReHM',
+    'HKBUNLP/WSDMS-EMNLP2023': 'WSDMS',
+    'rfww/CMTMEME': 'Meme Trojan',
+    'HKBUNLP/ScratchEval': 'ScratchEval',
+    'bianyufan/DSR': 'DSR',
+    'CodeLLM-Research/Tree-of-Evolution': 'Tree-of-Evolution',
+    'Healthcare-Data-Mining-Laboratory/ClinRaGen': 'ClinRaGen',
+    '2302Jerry/Data-Repo': 'Rumor & Stance Data',
+    'renatz/REFLEX': 'REFLEX',
+    'GoatLMM/goatbench': 'GOAT-Bench',
+    'GoatLMM/mrharm': 'Mr.Harm',
+    'Healthcare-Data-Mining-Laboratory/PromptMedTS-V1': 'ProMedTS',
+    'HKBUNLP/AMR-Evol': 'AMR-Evol',
+    'MichaelZeng0420/MM-Critic': 'MM-CRITIC',
+    'renatz/SHARP': 'SHARP',
+    'MichaelZeng0420/MemeAegis-AAAI': 'MemeAegis'
+  },
   models: [
     'ZhenYe234/hubert_base_general_audio',
     'ZhenYe234/xcodec',
@@ -83,8 +105,9 @@ async function readCount(group, id) {
   }
 }
 
-const snapshot = {};
-for (const [group, ids] of Object.entries(sources)) {
+const snapshot = { works: sources.github };
+for (const [group, entries] of Object.entries(sources)) {
+  const ids = group === 'github' ? Object.keys(entries) : entries;
   if (new Set(ids.map(id => id.toLowerCase())).size !== ids.length) throw new Error('Duplicate in ' + group);
   const rows = [];
   for (const id of ids) rows.push([id, await readCount(group, id)]);
