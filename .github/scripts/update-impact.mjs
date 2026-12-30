@@ -105,16 +105,17 @@ async function readCount(group, id) {
   }
 }
 
-const snapshot = { works: sources.github };
+const snapshot = { stars: 0, downloads: 0 };
 for (const [group, entries] of Object.entries(sources)) {
   const ids = group === 'github' ? Object.keys(entries) : entries;
   if (new Set(ids.map(id => id.toLowerCase())).size !== ids.length) throw new Error('Duplicate in ' + group);
-  const rows = [];
-  for (const id of ids) rows.push([id, await readCount(group, id)]);
-  snapshot[group] = Object.fromEntries(rows.sort((a, b) => b[1] - a[1]));
-  console.log(group, rows.length, rows.reduce((sum, row) => sum + row[1], 0));
+  let total = 0;
+  for (const id of ids) total += await readCount(group, id);
+  if (!total) throw new Error('Empty count for ' + group);
+  snapshot[group === 'github' ? 'stars' : 'downloads'] += total;
+  console.log(group, ids.length, total);
 }
 
 // Never replace the last complete snapshot with a partial result.
-snapshot.updated = new Date().toISOString();
+snapshot.updated = new Date().toISOString().slice(0, 10);
 await writeFile(process.argv[2] || '_data/impact.json', JSON.stringify(snapshot, null, 2) + '\n');
