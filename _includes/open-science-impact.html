@@ -1,11 +1,5 @@
-<dl class="impact-totals" data-updated="{{ site.data.impact.updated }}" aria-label="Team projects and research contributions">
-  <div>
-    <dt><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m12 2 3.1 6.5 7.1 1-5.1 5 1.2 7.1-6.3-3.4-6.3 3.4 1.2-7.1-5.1-5 7.1-1Z"/></svg>GitHub Stars</dt>
-    <dd data-total="stars">{{ site.data.impact.stars }}</dd>
-  </div>
-  <div>
-    <dt><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Hugging Face Downloads</dt>
-    <dd data-total="downloads">{{ site.data.impact.downloads }}</dd>
-  </div>
-</dl>
-<script src="{{ '/assets/js/open-science.js' | relative_url }}" defer></script>
+<p class="impact-totals" data-updated="{{ site.data.impact.updated }}">
+  As of <time datetime="{{ site.data.impact.updated }}">{{ site.data.impact.updated | date: "%B %Y" }}</time>, the open-source projects I helped build have earned <strong><span data-total="stars">{{ site.data.impact.stars }}</span> GitHub stars</strong>.
+  Our models and datasets have been downloaded <strong><span data-total="downloads">{{ site.data.impact.downloads }}</span> times</strong> on Hugging Face.
+</p>
+<script src="{{ '/assets/js/open-science.js' | relative_url }}?v=2" defer></script>

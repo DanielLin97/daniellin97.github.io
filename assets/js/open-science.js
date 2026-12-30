@@ -3,15 +3,19 @@
   if (!block) return;
   const stars = block.querySelector('[data-total="stars"]');
   const downloads = block.querySelector('[data-total="downloads"]');
+  const date = block.querySelector('time');
+  const month = new Intl.DateTimeFormat('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' });
   const format = new Intl.NumberFormat('en-US');
   const key = 'open-science-totals';
 
   function show(data) {
     if (!data || !Number.isSafeInteger(data.stars) || !Number.isSafeInteger(data.downloads) ||
         data.stars <= 0 || data.downloads <= 0 || !/^\d{4}-\d{2}-\d{2}$/.test(data.updated) ||
-        data.updated < block.dataset.updated) return false;
+        !Number.isFinite(Date.parse(data.updated)) || data.updated < block.dataset.updated) return false;
     stars.textContent = format.format(data.stars);
     downloads.textContent = format.format(data.downloads);
+    date.dateTime = data.updated;
+    date.textContent = month.format(Date.parse(data.updated));
     block.dataset.updated = data.updated;
     block.title = 'As of ' + data.updated + ' (UTC)';
     return true;
